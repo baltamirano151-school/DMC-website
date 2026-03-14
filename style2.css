@@ -1,0 +1,146 @@
+html, body {
+    margin:5px;
+    padding: 2px;
+
+
+}
+
+img
+{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 20%;
+}
+
+h2
+{
+    text-decoration: underline;
+}
+
+.slide-in-image {
+  animation-duration: 2s; 
+  animation-name: slideInDown;
+  animation-fill-mode: forwards; 
+  width: 30%;
+}
+
+@keyframes slideInDown {
+  0% {
+    transform: translateY(-100%);
+    opacity: 0;
+  }
+  100% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+body 
+{
+    color: black;
+    font-family: "Georgia", serif;
+    background-color: firebrick;
+
+}
+
+header
+{
+    text-align: center;
+}
+
+button {
+  font-size: 16px;
+  padding: 10px 20px;
+  margin-top: 20px;
+  cursor: pointer;
+}
+
+.button-container {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+
+#Textbox1
+{
+    grid-area: box1;
+    border: 2px solid black;
+}
+
+main
+{
+    grid-area: box2;
+    border: 2px solid black;
+
+    img{
+        width: 25%;
+    }
+}
+
+#Textbox3
+{
+    border: 2px solid black;
+    grid-area: box3;
+
+    img{
+        width:40%
+    }
+}
+
+section
+{
+    grid-area: box4;
+    border: 2px solid black;
+}
+
+footer
+{
+    border: 2px solid black;
+    grid-area: foot;
+}
+
+a
+{
+    color: black;
+}
+
+ .grid-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  gap: 8px;
+  grid-template-areas: 
+    "box1 box1 box1 box1"
+    "box2 box2 box3 box3"
+    "box4 box4 box4 box4"
+    "foot foot foot foot";
+  width: 100%;
+  min-height: 100vh;
+}
+
+@media screen and (width < 580px)
+{
+  .grid-container
+  {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-areas: 
+    "foot foot foot foot"
+    "box1 box1 box1 box1"
+    "box4 box4 box4 box4"
+    "box2 box2 box3 box3";
+    width: 100%;
+    min-height: 100vh;
+  } 
+
+  img
+  {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 60%;
+
+  }
+  
+}

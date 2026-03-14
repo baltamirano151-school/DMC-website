@@ -1,0 +1,155 @@
+html, body {
+    margin:5px;
+    padding: 2px;
+
+
+}
+
+img
+{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 20%;
+}
+
+h2
+{
+    text-decoration: underline;
+}
+
+.slide-in-image {
+  animation-duration: 2s; 
+  animation-name: slideInDown;
+  animation-fill-mode: forwards; 
+  width: 30%;
+}
+
+@keyframes slideInDown 
+{
+  0% {
+    transform: translateY(-100%);
+    opacity: 0;
+  }
+  100% 
+  {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+body 
+{
+    color: grey;
+    font-family: "Georgia", serif;
+    background-image: linear-gradient(to right, #990000 50%, #004466 50%);
+
+}
+
+header{
+    text-align: center;
+}
+
+button 
+{
+  font-size: 16px;
+  padding: 10px 20px;
+  margin-top: 20px;
+  cursor: pointer;
+  border: 2px solid black;
+}
+
+.button-container 
+{
+  display: flex;
+  gap: 10px;
+  justify-content: space-between;
+  width: 300px;
+  margin: auto;
+}
+
+
+#Textbox1
+{
+    grid-area: box1;
+    border: 2px solid grey;
+}
+
+main
+{
+    grid-area: box2;
+    border: 2px solid grey;
+
+    img{
+        width: 45%;
+    }
+}
+
+#Textbox3
+{
+    border: 2px solid grey;
+    grid-area: box3;
+
+    img{
+        width:45%
+    }
+}
+
+section
+{
+    grid-area: box4;
+    border: 2px solid grey;
+}
+
+footer
+{
+    border: 2px solid grey;
+    grid-area: foot;
+}
+
+a
+{
+    color: grey;
+}
+
+ .grid-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  gap: 8px;
+  grid-template-areas: 
+    "box1 box1 box1 foot"
+    "box3 box3 box2 box2"
+    "box3 box3 box2 box2"
+    "box4 box4 box4 box4";
+  width: 100%;
+  min-height: 100vh;
+}
+
+@media screen and (width < 580px)
+{
+  .grid-container
+  {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-areas: 
+    "box4 box4 box4 box4"
+    "box1 box1 box1 box1"
+    "box3 box3 box3 box3"
+    "foot box2 box2 box2";
+    width: 100%;
+    min-height: 100vh;
+  } 
+
+  img
+  {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 50%;
+  }
+  
+}
+
+
+
+
